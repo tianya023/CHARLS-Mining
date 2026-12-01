@@ -1,4 +1,4 @@
 interface:
-  display_name: "CHARLS-Whiter"
+  display_name: "CHARLS-Mining"
   short_description: "依据本地问卷、编码本和文献，检索 CHARLS 变量并构建可复现的调查分析"
-  default_prompt: "用 $charls-whiter 核查我的研究问题在哪些波次可做，并用本地数据验证变量和样本。"
+  default_prompt: "用 $charls-mining 核查我的研究问题在哪些波次可做，并用本地数据验证变量和样本。"
